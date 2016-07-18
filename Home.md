@@ -1,1 +1,2 @@
-Welcome to the jschema wiki!
+
+https://github.com/stepan-perlov/jschema/blob/master/doc/index.rst
